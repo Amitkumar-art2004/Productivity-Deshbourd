@@ -1,0 +1,632 @@
+/*
+* Prefixed by https://autoprefixer.github.io
+* PostCSS: v8.4.14,
+* Autoprefixer: v10.4.7
+* Browsers: last 4 version
+*/
+
+:root{
+    --pre:#F8F4E1;
+    --sec:#381c0a;
+    --tre1:#FEBA17; 
+    --tre2:#74512D; 
+    --red:red;
+    --green:green;
+    --black : black;
+}
+@font-face {
+    font-family: aeonik;
+    font-weight: 200;
+    src: url(./AeonikTRIAL-Light.otf);
+}
+@font-face {
+    font-family: aeonik;
+    font-weight: 500;
+    src: url(./AeonikTRIAL-Regular.otf);
+}
+@font-face {
+    font-family: aeonik;
+    font-weight: 700;
+    src: url(./AeonikTRIAL-Bold.otf);
+}
+*{
+    padding: 0;
+    margin: 0;
+    -webkit-box-sizing: border-box;
+            box-sizing: border-box;
+    font-family: aeonik;
+    color: var(--pre);
+}
+html,
+body{
+    width: 100%;
+    height: 100%;
+}
+body{
+    background-color: var(--sec);
+}
+#main{
+    height: 110%;
+    width: 100%;
+    padding-top: 100px;
+}
+
+section.allElems{
+    height: 100%;
+    width: 100%;
+    padding: 2rem;
+    overflow: auto;
+    position: absolute;
+}
+
+.allElems header{
+    width: 100%;
+    background-image: url(https://images.unsplash.com/photo-1717361279773-b2e7ee713d2e?q=80&w=3869&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+    background-position: center;
+    margin-bottom: 40px;
+    border-radius: 20px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+    padding: 35px 50px;
+}
+.allElems header .header1 h1{
+    font-size: 80px;
+    font-weight: 700;
+    margin-bottom: 60px;
+}
+.allElems header .header1 h2{
+    font-size: 40px;
+    font-weight: 500;
+}
+.allElems header .header1 h4{
+    font-size: 70px;
+    font-size: 500;
+}
+.allElems header .header2 h2{
+    font-size: 70px;
+    font-size: 700;
+}
+.allElems header .header2 h4{
+    font-size: 60px;
+    margin-bottom: 40px;
+    font-weight: 500;
+
+}
+.allElems header .header2 h3{
+    font-size: 20px;
+    font-size: 500;
+    opacity: 0.8;
+}
+.allElems .allFeature{
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+    -webkit-box-align: start;
+        -ms-flex-align: start;
+            align-items: flex-start;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+    gap: 40px;
+}
+
+.elem{
+    background-color: var(--tre2);
+    border-radius: 20px;
+    height: 400px;
+    width: 300px;
+    overflow: hidden;
+    position: relative;
+    -webkit-transition: all ease 0.2s;
+    -o-transition: all ease 0.2s;
+    transition: all ease 0.2s;
+    cursor: pointer;
+    -webkit-box-shadow: 0 5px 20px var(--black);
+            box-shadow: 0 5px 20px var(--black);
+}
+.elem:active{
+    scale:0.97;
+}
+.elem img{
+    width: 100%;
+    height: 100%;
+    -o-object-fit: cover;
+       object-fit: cover;
+}
+.elem h2{
+    position: absolute;
+    bottom: 4%;
+    right: 5%;
+    font-weight: 200;
+    font-size: 33px;
+}
+.fullElem{
+    height: 100%;
+    width: 100%;
+    background-color: var(--sec);
+    padding: 40px;
+    display: none;
+    position: absolute;
+    top: 0;
+    z-index: 999;
+}
+.back{
+    position: absolute;
+    right: 5%;
+    background-color: var(--red);
+    /* color: #74512D; */
+    border-radius: 10px;
+    padding: 15px 22px;
+    border: none;
+    font-size: 25px;
+    font-size: 500;
+    cursor: pointer;
+}
+.back:active{
+    scale: 0.97;
+}
+/* .todo-list-fullpage{
+    display: block;
+} */
+
+.todo-list-fullpage h2{
+    font-size: 65px;
+}
+.todo-list-fullpage .todo-container{
+    height: 80%;
+    width: 100%;
+    margin-top: 40px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+}
+
+.todo-list-fullpage .todo-container .addtask{
+    height: 100%;
+    width: 33%;
+    background-color: var(--tre2);
+    border-radius: 20px;
+}
+
+.todo-list-fullpage .todo-container .alltask{
+    height: 100%;
+    width: 65%;
+    background-color: var(--tre2);
+    border-radius: 20px;
+}
+
+.todo-list-fullpage .todo-container .addtask form{
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    -webkit-box-align: start;
+        -ms-flex-align: start;
+            align-items: flex-start;
+    padding: 30px;
+}
+
+.todo-list-fullpage .todo-container .addtask form input#taskInput {
+    padding: 15px 25px;
+    width: 100%;
+    font-size: 26px;
+    background-color: var(--sec);
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+.todo-list-fullpage .todo-container .addtask form textarea {
+    padding: 15px 25px;
+    width: 100%;
+    font-size: 26px;
+    background-color: var(--sec);
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    margin-bottom: 20px;
+}
+.todo-list-fullpage .todo-container .addtask form button {
+    padding: 15px 25px;
+    width: 100%;
+    font-size: 28px;
+    background-color: var(--tre1);
+    border-radius: 5px;
+    color: var(--tre2);
+    border: none;
+    outline: none;
+    font-weight: 700;
+    margin-bottom: 20px;
+    -webkit-transition: all ease 0.2s;
+    -o-transition: all ease 0.2s;
+    transition: all ease 0.2s;
+}
+.todo-list-fullpage .todo-container .addtask form button:active{
+    scale: 0.97;
+}
+
+.todo-list-fullpage .todo-container .alltask{
+    height: 100%;
+    width: 65%;
+    background-color: var(--tre2);
+    border-radius: 20px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    -webkit-box-align: start;
+        -ms-flex-align: start;
+            align-items: flex-start;
+    padding: 30px;
+    overflow: auto;
+}
+
+.todo-list-fullpage .todo-container .alltask .task{
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+    width: 100%;
+    background-color: var(--pre);
+    padding: 20px 30px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+.todo-list-fullpage .todo-container .alltask .task h5{
+    color: var(--sec);
+    font-size: 30px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    gap: 15px;
+}
+.todo-list-fullpage .todo-container .alltask .task span{
+    color: var(--pre);
+    background-color: var(--red);
+    padding: 4px 8px;
+    border-radius: 50px;
+    font-size: 12px;
+}
+.todo-list-fullpage .todo-container .alltask .task span.true{
+    opacity: 1;
+}
+.todo-list-fullpage .todo-container .alltask .task span.false{
+    opacity: 0;
+}
+.todo-list-fullpage .todo-container .alltask .task button{
+    padding: 15px 30px;
+    color: var(--pre);
+    background-color:var(--green) ;
+    font-size: 18px;
+    border-radius: 10px;
+    border: none;
+    font-weight: 600;
+}
+.todo-list-fullpage .todo-container .alltask .task button:active{
+    scale: 0.97;
+}
+.mark-imp{
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    -webkit-box-pack:start;
+        -ms-flex-pack:start;
+            justify-content:flex-start ;
+    width: 100%;
+    padding: 10px 0;
+    margin-bottom: 20px;
+    gap: 30px;
+}
+
+.mark-imp input{
+    scale :1.6;
+}
+.mark-imp lable{
+    font-size:  20px;
+}
+
+
+/* Daily Planner */
+
+/* .daily-planner-fullpage{
+    display: block;
+} */
+.daily-planner-fullpage h2{
+    font-size:70px;
+}
+
+.daily-planner-fullpage .day-planner{
+    background-color: var(--tre2);
+    height: 85%;
+    margin-top: 40px;
+    width: 100%;
+    border-radius: 10px;
+    padding: 30px;
+    overflow: auto;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+    -webkit-box-align: start;
+        -ms-flex-align: start;
+            align-items: flex-start;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+}
+
+.daily-planner-fullpage .day-planner .day-planner-time{
+    /* background-color: red; */
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    position: relative;
+    width: 49%;
+    margin-bottom: 15px;
+}
+
+.daily-planner-fullpage .day-planner .day-planner-time input{
+    padding: 20px 45px;
+    width: 100%;
+    background-color: var(--sec);
+    border-radius: 5px;
+    border: none;
+    font-size: 32px;
+    padding-top: 34px;
+    outline: none;
+}
+.daily-planner-fullpage .day-planner .day-planner-time p{
+    position: absolute;
+    top: 12%;
+    left: 2%;
+    font-size: 18px;
+    color: var(--tre1);
+}
+
+/* Motivational quote */
+
+
+.motivation-fullPage-container{
+    height: 100%;
+    width: 100%;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+    overflow: auto;
+}
+
+.motivation-fullpage .motivation-container{
+    height: 500px;
+    width: 70%;
+    position: absolute;
+    
+}
+
+.motivation-fullpage .motivation-container::after{
+    content: '';
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    background-color: var(--tre1);
+    border-radius: 50px;
+    scale: 1.15;
+    -webkit-filter:blur(150px);
+            filter:blur(150px);
+    z-index: 8;
+}
+
+.motivation-fullpage .motivation-container .motivation-wrapper{
+    z-index: 10;
+    position: absolute;
+    width: 100%;
+    background-color: var(--tre1);
+    border-radius: 40px;
+    padding: 20px;
+    border: 5px solid var(--sec);
+}
+.motivation-1{
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    -webkit-box-pack: start;
+        -ms-flex-pack: start;
+            justify-content: flex-start;
+
+}
+.motivation-1 h2{
+    background-color: var(--tre2);
+    border: 5px solid var(--sec);
+    padding: 30px;
+    width: -webkit-fit-content;
+    width: -moz-fit-content;
+    width: fit-content;
+    border-radius: 20px;
+    font-weight: 500;
+    font-size: 40px;
+    text-align: right;
+}
+
+.motivation-2{
+    padding: 20px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+
+}
+.motivation-2 h1{
+    font-size: 60px;
+    font-weight: 700;
+    color: var(--sec);
+}
+.motivation-3{
+    margin-top: 30px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    -webkit-box-pack: end;
+        -ms-flex-pack: end;
+            justify-content: flex-end;
+
+}
+.motivation-3 h2{
+    background-color: var(--tre2);
+    padding: 30px;
+    width: -webkit-fit-content;
+    width: -moz-fit-content;
+    width: fit-content;
+    border: 5px solid var(--sec);
+    border-radius: 20px;
+    font-weight: 500;
+    font-size: 40px;
+    text-align: right;
+}
+.motivation-fullpage .motivation-container .motivation-wrapper img{
+    position: absolute;
+    right: 5%;
+    top: 5%;
+    opacity: 0.4;
+    height: 120px;
+}
+
+.pomodoro-fullpage h2{
+    font-size: 55px;
+}
+.pomodoro-fullpage .session{
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    -webkit-transform: translate(-50%,0);
+        -ms-transform: translate(-50%,0);
+            transform: translate(-50%,0);
+    background-color: var(--green);
+    font-size: 30px;
+    border-radius: 5px;
+    padding: 15px 30px;
+
+}
+.pomodoro-fullpage .pomo-timer{
+    position: absolute;
+    top: 45%;
+    left: 50%;
+    -webkit-transform: translate(-50%,-50%);
+        -ms-transform: translate(-50%,-50%);
+            transform: translate(-50%,-50%);
+    text-align: center;
+}
+.pomodoro-fullpage .pomo-timer h1{
+    font-size: 170px;
+}
+.pomodoro-fullpage .pomo-timer button{
+    background-color: var(--tre2);
+    padding: 15px 40px;
+    font-size: 32px;
+    margin: 10px;
+    border-radius: 5px;
+    border: none;
+    -webkit-box-shadow: 7px 7px 0px var(--black);
+            box-shadow: 7px 7px 0px var(--black);
+    -webkit-transition: all ease 0.2s;
+    -o-transition: all ease 0.2s;
+    transition: all ease 0.2s;
+    font-weight: 700;
+}
+
+.pomodoro-fullpage .pomo-timer button:active{
+    -webkit-box-shadow: 0px 0px 0px var(--black);
+            box-shadow: 0px 0px 0px var(--black);
+}
+nav{
+    position: fixed;
+    top: 0;
+    z-index: 999;
+    height: 60px;
+    width: 100%;
+    padding: 30px 40px;
+    margin-bottom: 35px;
+    
+}
+.nav-in{
+    background-color: var(--tre2);
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+    padding: 20px 30px;
+    border-radius: 10px;
+
+}
+.nav-in h2{
+    font-size: 30px;
+    font-weight: 700;
+}
+.theme{
+    position: absolute;
+    right: 3%;
+    background-color: var(--pre);
+    padding: 12px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.theme h4{
+    color: var(--sec);
+    font-weight: 700;
+    font-size: 20px;
+    pointer-events: none;
+}
+.theme:active{
+    scale: 0.96;
+}
